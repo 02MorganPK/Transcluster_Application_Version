@@ -1,0 +1,10 @@
+item,value
+processed_data_md5,a7a4b2248813f83845faad50c228d584
+input_rows,25916
+simulated_trajectories,60
+mobility_matrices,30
+result_tables,8
+result_figures,7
+frozen_input,TRUE
+r_version,4.3.1
+data_table_version,1.17.8

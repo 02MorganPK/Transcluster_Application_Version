@@ -1,0 +1,43 @@
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*~
+
+# R and Python temporary files
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+
+# Compiled objects and report intermediates
+*.o
+*.so
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+build/
+preview/
+
+# Full-pipeline outputs are regenerated and are too large for ordinary Git
+outputs/
+*.rds
+*.RDS
+*.RData
+cache/
+
+# Office temporary files
+~$*.docx
+~$*.pptx
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
