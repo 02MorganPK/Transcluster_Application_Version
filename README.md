@@ -92,7 +92,7 @@ Column definitions are in [DATA_DICTIONARY.md](DATA_DICTIONARY.md). All committe
 
 ## Simulation engine
 
-The C epidemic engine is a derivative of a simulation program belonging to the lab I did this work in, so it is not published here pending the lab's permission. The scripts under `src/simulation/` and `src/estimation/` still reference it at `src/simulation_engine/`, which is where it sits in the working repository.
+The C epidemic engine is a derivative of a simulation program belonging to the lab I did this work in, so it is not published here. The scripts under `src/simulation/` and `src/estimation/` still reference it at `src/simulation_engine/`, which is where it sits in the working repository.
 
 What this means in practice:
 

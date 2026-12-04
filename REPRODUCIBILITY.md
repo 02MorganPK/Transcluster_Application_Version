@@ -35,7 +35,7 @@ install.packages("jsonlite")
 
 #### 1. Compile the simulation engine
 
-The engine is a derivative of a lab simulation program and is not published in this repository pending the lab's permission, so this step cannot be run here. With the engine present at `src/simulation_engine/`, it is:
+The engine is a derivative of a lab simulation program and is not published in this repository, so this step cannot be run here. With the engine present at `src/simulation_engine/`, it is:
 
 ```bash
 make engine
